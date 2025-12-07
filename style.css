@@ -1,0 +1,157 @@
+/* minimal styling (sama seperti sebelumnya) */
+body {
+  font-family: Arial, sans-serif;
+  background: #ffe6f2; 
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  background: #ff4da6; 
+  color: #fff;
+  padding: 12px 18px;
+}
+
+.menu-toggle {
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: white;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.sidebar {
+  width: 250px;
+  background: #cc0077; 
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  transition: transform 0.3s ease;
+  transform: translateX(-100%);
+  z-index: 1000;
+}
+.sidebar.active {
+  transform: translateX(0);
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.btn-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.content {
+  margin-left: 0;
+  padding: 14px;
+}
+
+.section-form,
+.section-table {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 6px rgba(255, 0, 128, 0.1); /* pink shadow */
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ff99cc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #ff4da6; 
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-right: 6px;
+}
+.btn-primary:hover {
+  background: #e60073;
+}
+
+.btn-secondary {
+  background: #ff80bf; 
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-right: 6px;
+}
+.btn-secondary:hover {
+  background: #ff4da6;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+table th,
+table td {
+  padding: 10px;
+  border-bottom: 1px solid #ffe0f0;
+  text-align: left;
+}
+table th {
+  background: #ff4da6; 
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .btn-close {
+    display: block;
+  }
+  .sidebar {
+    transform: translateX(-110%);
+    transition: transform 0.3s ease;
+  }
+  .sidebar.active {
+    transform: translateX(0);
+  }
+}
